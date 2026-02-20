@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delicious Pizza</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff8f0;
+        }
+
+        /* navbar */
+        nav {
+            background-color: #e63946;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: white;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #ffe66d;
+        }
+
+        /* hero section */
+        .hero {
+            height: 80vh;
+            background-image: url("https://images.unsplash.com/photo-1601924582975-7c7a3c9c8f0d");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            background: rgba(0,0,0,0.6);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* menu section */
+        .menu {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            margin-bottom: 40px;
+            font-size: 35px;
+            color: #e63946;
+        }
+
+        .pizza-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .pizza-card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .pizza-card:hover {
+            transform: scale(1.05);
+        }
+
+        .pizza-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .pizza-card h3 {
+            margin: 15px 0;
+            color: #333;
+        }
+
+        .pizza-card p {
+            color: #777;
+        }
+
+        .pizza-card button {
+            margin-top: 15px;
+            padding: 10px 15px;
+            border: none;
+            background-color: #e63946;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .pizza-card button:hover {
+            background-color: #d62828;
+        }
+
+        /* footer */
+        footer {
+            background-color: #e63946;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* responsive */
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 30px;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            nav ul {
+                margin-top: 10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h1>🍕 Pizza Heaven</h1>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h2>Fresh & Delicious Pizza Everyday!</h2>
+    </section>
+
+    <section class="menu">
+        <h2>Our Popular Pizzas</h2>
+
+        <div class="pizza-container">
+
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" alt="Margherita Pizza">
+                <h3>Margherita</h3>
+                <p>Classic delight with fresh tomatoes and mozzarella.</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1548365328-5c7fbb59a9b4" alt="Pepperoni Pizza">
+                <h3>Pepperoni</h3>
+                <p>Loaded with spicy pepperoni and extra cheese.</p>
+                <button>Order Now</button>
+            </div>
+
+            <div class="pizza-card">
+                <img src="https://images.unsplash.com/photo-1600628422019-5e1d2c4a6c0f" alt="Veggie Pizza">
+                <h3>Veggie Special</h3>
+                <p>Fresh vegetables with delicious cheese blend.</p>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 Pizza Heaven | All Rights Reserved
+    </footer>
+
+</body>
+</html>
